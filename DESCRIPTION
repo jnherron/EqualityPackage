@@ -10,3 +10,5 @@ Roxygen: list(markdown = TRUE)
 Config/roxygen2/version: 8.1.2
 Suggests:
     tinytest
+URL: https://github.com/jnherron/EqualityPackage
+BugReports: https://github.com/jnherron/EqualityPackage/issues
