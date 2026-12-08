@@ -1,0 +1,12 @@
+Package: EqualityPackage
+Title: Performs Tolerance-Based Equality Comparisons
+Version: 0.0.0.9000
+Authors@R: 
+    person("Jamie", "Herron", , "jamienh@byu.edu", role = c("aut", "cre"))
+Description: EqualityPackage defines a replacement function for the base R '==' function to allow comparisons given a specified floating-point tolerance. This supplied tolerance must be one numeric value. It returns a function that compares two input variables and returns a logical signifying if they are equal or not. With sqrt(.Machine$double.eps) as a default, the user may set any tolerance level to the returned function. The function accounts for the basic variable types (character, complex, double, integer, logical, raw, and factor); basic data structures (list, vector, matrix, array, and data frame); and NA's. However, only numeric comparisons use the supplied tolerance. In the case of variables with multiple elements, the function returns a vector, matrix, or array of logicals. If an empty vector is provided, the function returns logical(0). If NA's or NaN's are provided, the function returns NA. If data structures are of differing sizes, the smaller is replicated until they are the same size.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.2
+Suggests:
+    tinytest
