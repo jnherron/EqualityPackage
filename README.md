@@ -20,7 +20,11 @@ matrices, arrays, lists, and data frames.
 You can install the development version of EqualityPackage like so:
 
 ``` r
-# FILL THIS IN! HOW CAN PEOPLE INSTALL YOUR DEV PACKAGE?
+# Install remotes if you don't already have it
+install.packages("remotes")
+
+# Install EqualityPackage from GitHub
+remotes::install_github("jnherron/EqualityPackage")
 ```
 
 ## Example

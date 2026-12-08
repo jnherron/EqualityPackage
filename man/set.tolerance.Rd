@@ -15,11 +15,11 @@ sqrt(.Machine$double.eps).}
 Function that compares two values with the provided tolerance
 }
 \description{
-set.tolerance() defines a replacement function for the base R '=='
-function to allow comparisons given a specified floating-point
-tolerance. It returns a function that compares two input variables
-and returns a logical value signifying if they are equal or not.
-With sqrt(.Machine$double.eps) as a default, the user may set any
+set.tolerance() returns a function that can be used as a
+tolerance-based replacement for the base R == operator. It
+returns a function that compares two input variables and returns
+a logical value signifying if they are equal or not. With
+sqrt(.Machine$double.eps) as a default, the user may set any
 tolerance level to the returned function. The function accounts for
 the basic variable types (character, complex, double, integer,
 logical, raw, and factor); basic data structures (list, vector,
